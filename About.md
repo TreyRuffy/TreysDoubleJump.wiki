@@ -1,0 +1,2 @@
+# Why Trey's Double Jump?
+My plugin is a very simple, lightweight plugin to have installed onto your server! It is very useful for hub servers and is consistently being updated! If you find a bug or want a feature added, head on over to the [issues](https://github.com/TreyRuffy/TreysDoubleJump-1.9/issues) page, and I will more than likely add it in or fix the bug!
