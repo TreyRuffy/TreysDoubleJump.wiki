@@ -1,1 +1,1 @@
-[Home](https://github.com/TreyRuffy/TreysDoubleJump-1.9/wiki) | [Permissions](https://github.com/TreyRuffy/TreysDoubleJump-1.9/wiki/Permissions)
+[Home](https://github.com/TreyRuffy/TreysDoubleJump-1.9/wiki) | [About](https://github.com/TreyRuffy/TreysDoubleJump-1.9/wiki/About) | [Download Link](https://www.spigotmc.org/resources/treys-double-jump-up-to-1-8.17943/) | [Permissions](https://github.com/TreyRuffy/TreysDoubleJump-1.9/wiki/Permissions)
