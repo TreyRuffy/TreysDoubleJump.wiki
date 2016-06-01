@@ -1,0 +1,12 @@
+# These are the things I need to do.
+| Things I need to do |
+| ------------------- |
+| Add /tdj toggle |
+| Add a config |
+
+| Things I have done | When I did them |
+| ------------------ | --------------- |
+| Add a launch sound | 2.0 |
+| Add launch particles | 2.0 / Changed in 2.1 |
+| Add permissions | 3.0 |
+| Add NCP support | 4.0 |
