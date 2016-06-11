@@ -3,6 +3,7 @@
 | ------------------- |
 | Add /tdj toggle |
 | Add a config |
+| Add per world support |
 
 | Things I have done | When I did them |
 | ------------------ | --------------- |
