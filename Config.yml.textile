@@ -1,11 +1,6 @@
 "Sound List":https://github.com/TreyRuffy/TreysDoubleJump/wiki/Sounds
 
 Velocity: 1.6 # Amount of power for the double jumps
-Particles: # Section about particles
-  Enabled: true # Do you want them enabled?
-  Type: EXPLOSION_NORMAL # Type of particles
-  Amount: 3 # Amount of particles (Mess around with this)
-  Size: 5 # Size of particles (Mess around with this)
 Sounds: # Section about sounds
   Enabled: true # Do you want them enabled?
   Type: ENTITY_BAT_TAKEOFF # Type of sound (no ENTITY for 1.8)
