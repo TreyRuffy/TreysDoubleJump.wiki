@@ -3,6 +3,7 @@
 * [About](https://github.com/TreyRuffy/TreysDoubleJump/wiki/About)
 * [Downloads](https://www.spigotmc.org/resources/19630)
 * [To-Do](https://github.com/TreyRuffy/TreysDoubleJump/wiki/To-Do)
+* [Config.yml](https://github.com/TreyRuffy/TreysDoubleJump/wiki/Config.yml)
 * [Sounds](https://github.com/TreyRuffy/TreysDoubleJump/wiki/Sounds)
 * [Particles](https://github.com/TreyRuffy/TreysDoubleJump/wiki/Particles)
 * [Commands] (https://github.com/TreyRuffy/TreysDoubleJump/wiki/Commands)
