@@ -1,4 +1,4 @@
-#Plugin Permissions
+##Plugin Permissions
 | Permission | Description | Default |
 | ---------- | ----------- | ------- |
 | tdr.use    | Use the plugin (Disable with -tdj.use) | True |
