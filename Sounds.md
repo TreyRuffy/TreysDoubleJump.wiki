@@ -4,4 +4,6 @@ The use the sounds for your version of bukkit. To find out your version, do /ver
 If it does not look like it works for your version (Example: ENTITY_POLAR_BEAR_AMBIENT for 1.8) don't use it ;D
 ***
 
-####http://pastebin.com/wAeqLE6n
+####http://pastebin.com/GbD9p0uK <-- 1.8
+
+####http://pastebin.com/wAeqLE6n <-- 1.10
