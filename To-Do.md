@@ -4,6 +4,8 @@
 | Add /tdj toggle |
 | Add a config |
 | Add per world support |
+| Add custom particles and sounds |
+| Add a custom velocity |
 
 | Things I have done | When I did them |
 | ------------------ | --------------- |
@@ -11,4 +13,3 @@
 | Add launch particles | 2.0 / Changed in 2.1 |
 | Add permissions | 3.0 |
 | Add NCP support | 4.0 |
-| Add 1.10 support | 6.0 |
