@@ -11,7 +11,7 @@
 
 | Things I have done | When I did them |
 | ------------------ | --------------- |
-| Add a launch sound | 2.0 |
-| Add launch particles | 2.0 / Changed in 2.1 |
-| Add permissions | 3.0 |
-| Add NCP support | 4.0 |
+| Add a launch sound | 0.2.0 |
+| Add launch particles | 0.2.0 / Changed in 0.2.1 |
+| Add permissions | 0.3.0 |
+| Add NCP support | 0.4.0 |
