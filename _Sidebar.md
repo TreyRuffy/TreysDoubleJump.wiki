@@ -4,6 +4,7 @@
 * [Downloads](https://www.spigotmc.org/resources/19630)
 * [To-Do](https://github.com/TreyRuffy/TreysDoubleJump/wiki/To-Do)
 * [Sounds](https://github.com/TreyRuffy/TreysDoubleJump/wiki/Sounds)
+* [Particles](https://github.com/TreyRuffy/TreysDoubleJump/wiki/Particles)
 * [Commands] (https://github.com/TreyRuffy/TreysDoubleJump/wiki/Commands)
 * [Permissions](https://github.com/TreyRuffy/TreysDoubleJump/wiki/Permissions)
 * [Contact Me](https://www.spigotmc.org/conversations/add?to=Treyruffy)
