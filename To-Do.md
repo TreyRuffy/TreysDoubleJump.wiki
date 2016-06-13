@@ -6,6 +6,8 @@
 | Add per world support |
 | Add custom particles and sounds |
 | Add a custom velocity |
+| Add mcstats support |
+| Add an updater |
 
 | Things I have done | When I did them |
 | ------------------ | --------------- |
