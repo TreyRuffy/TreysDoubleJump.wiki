@@ -1,5 +1,4 @@
 "Sound List":https://github.com/TreyRuffy/TreysDoubleJump/wiki/Sounds
-"Particle List":https://github.com/TreyRuffy/TreysDoubleJump/wiki/Particles
 
 Velocity: 1.6 # Amount of power for the double jumps
 Particles: # Section about particles
