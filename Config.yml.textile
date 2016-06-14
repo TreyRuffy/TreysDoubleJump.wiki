@@ -3,7 +3,7 @@
 Velocity: 1.6 # Amount of power for the double jumps
 Sounds: # Section about sounds
   Enabled: true # Do you want them enabled?
-  Type: ENTITY_BAT_TAKEOFF # Type of sound (no ENTITY for 1.8)
+  Type: ENTITY_BAT_TAKEOFF # Type of sound (no ENTITY_ for 1.8)
 EnabledWorlds: # The worlds you want it to work in
 - world
 - world_the_end
