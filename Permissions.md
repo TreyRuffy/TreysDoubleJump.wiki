@@ -1,7 +1,8 @@
 ##Plugin Permissions
 | Permission | Description | Default |
 | ---------- | ----------- | ------- |
-| tdr.* | Get all the permissions | OP |
-| tdr.use    | Use the plugin (Disable with -tdj.use) | True |
-| tdr.ncp    | Used if you have NCP | OP |
-| tdr.sounds | Used for sounds (Disable with -tdj.sounds) | True |
+| tdj.* | Get all the permissions | OP |
+| tdj.use    | Use the plugin (Disable with -tdj.use) | True |
+| tdj.ncp    | Used if you have NCP | OP |
+| tdj.sounds | Used for sounds (Disable with -tdj.sounds) | True |
+| tdj.particles | Used for particles (Disable with -tdj.particles | True |
