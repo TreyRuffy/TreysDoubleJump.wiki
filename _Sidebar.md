@@ -1,4 +1,4 @@
-#####Pages
+##### Pages
 * [Home](https://github.com/TreyRuffy/TreysDoubleJump/wiki)
 * [About](https://github.com/TreyRuffy/TreysDoubleJump/wiki/About)
 * [Downloads](https://www.spigotmc.org/resources/19630)
