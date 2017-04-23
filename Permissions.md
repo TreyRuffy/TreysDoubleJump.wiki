@@ -1,4 +1,4 @@
-##Plugin Permissions
+## Plugin Permissions
 | Permission | Description | Default |
 | ---------- | ----------- | ------- |
 | tdj.* | Get all the permissions | OP |
