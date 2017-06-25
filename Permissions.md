@@ -5,4 +5,6 @@
 | tdj.use    | Use the plugin (Disable with -tdj.use) | True |
 | tdj.ncp    | Used if you have NCP | OP |
 | tdj.sounds | Used for sounds (Disable with -tdj.sounds) | True |
-| tdj.particles | Used for particles (Disable with -tdj.particles | True |
+| tdj.particles | Used for particles (Disable with -tdj.particles) | True |
+| tdj.fly | Used to /fly | OP |
+| tdj.nofall | No fall damage (Disable with-tdj.nofall) | True |
