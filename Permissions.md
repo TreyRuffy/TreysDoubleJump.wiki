@@ -8,3 +8,4 @@
 | tdj.particles | Used for particles (Disable with -tdj.particles) | True |
 | tdj.fly | Used to /fly | OP |
 | tdj.nofall | No fall damage (Disable with-tdj.nofall) | True |
+| tdj.command | Used to /tdj | True |
