@@ -1,2 +1,5 @@
 ## The commands
-/Fly and /tdj 
+| Command | Description | Permission |
+| ---------- | ----------- | ----------- |
+| /Fly | Lets you fly | tdj.fly |
+| /Tdj | Lets you toggle double jumping | tdj.command |
