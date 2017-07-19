@@ -9,3 +9,4 @@
 | tdj.fly | Used to /fly | OP |
 | tdj.nofall | No fall damage (Disable with-tdj.nofall) | True |
 | tdj.command | Used to /tdj | True |
+| tdj.updates | Tells these players on join there is an update | OP |
