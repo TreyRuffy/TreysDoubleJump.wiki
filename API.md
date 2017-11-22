@@ -1,5 +1,6 @@
 ## My plugin includes a small API which includes:
 | API Code | What it does |
+| -- | -- |
 | DoubleJump.getDoubleJumpTime(player) | Returns a integer the cooldown time |
 | DoubleJump.isDoubleJumpEnabled(player) | Returns a boolean of if double jumping is enabled |
 | DoubleJump.isGroundPoundEnabled(player) | Returns a boolean of if ground pounding is enabled |
