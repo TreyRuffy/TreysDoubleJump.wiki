@@ -1,5 +1,5 @@
 ## Welcome to the Trey's Double Jump wiki!
-![](https://i.gyazo.com/895ea46c7c29f09fbbd9e32b9f65efb4.jpg)
+![](https://i.imgur.com/8bZ3RAm.png)
 
 Welcome to the official Trey's Double Jump wiki for Bukkit or Spigot!
 
