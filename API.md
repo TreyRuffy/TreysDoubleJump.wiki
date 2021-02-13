@@ -9,3 +9,33 @@
 | DoubleJump.setDoubleJump(player, boolean) | Sets whether the player can use double jump |
 | DoubleJump.setFlight(player, boolean) | Sets whether the player can fly |
 | DoubleJump.setGroundPound(player, boolean) | Sets whether the player can ground pound |
+
+Include it in your Maven POM with:
+```
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+	<dependencies>
+		<dependency>
+		    <groupId>com.github.TreyRuffy</groupId>
+		    <artifactId>TreysDoubleJumpMain</artifactId>
+		    <version>*REPLACE WITH LATEST VERSION*</version>
+		</dependency>
+	</dependencies>
+```
+
+Include it in your root build.gradle with:
+```
+	allprojects {
+		repositories {
+			...
+			maven { url 'https://jitpack.io' }
+		}
+	}
+	dependencies {
+	        implementation 'com.github.TreyRuffy:TreysDoubleJumpMain:*REPLACE WITH LATEST VERSION*'
+	}
+```
