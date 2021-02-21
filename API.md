@@ -21,7 +21,7 @@ Include it in your Maven POM with:
 	<dependencies>
 		<dependency>
 		    <groupId>com.github.TreyRuffy</groupId>
-		    <artifactId>TreysDoubleJumpMain</artifactId>
+		    <artifactId>TreysDoubleJump</artifactId>
 		    <version>*REPLACE WITH LATEST VERSION*</version>
 		</dependency>
 	</dependencies>
@@ -36,6 +36,6 @@ Include it in your root build.gradle with:
 		}
 	}
 	dependencies {
-	        implementation 'com.github.TreyRuffy:TreysDoubleJumpMain:*REPLACE WITH LATEST VERSION*'
+	        implementation 'com.github.TreyRuffy:TreysDoubleJump:*REPLACE WITH LATEST VERSION*'
 	}
 ```
