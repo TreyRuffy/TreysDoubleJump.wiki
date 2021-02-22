@@ -1,3 +1,8 @@
+## [Check out the Javadoc](https://treyruffy.github.io/TreysDoubleJump/)
+
+<details>
+<summary>Ugly API</summary>
+
 ## My plugin includes a small API which includes:
 | API Code | What it does |
 | -- | -- |
@@ -9,6 +14,8 @@
 | DoubleJump.setDoubleJump(player, boolean) | Sets whether the player can use double jump |
 | DoubleJump.setFlight(player, boolean) | Sets whether the player can fly |
 | DoubleJump.setGroundPound(player, boolean) | Sets whether the player can ground pound |
+
+</details>
 
 Include it in your Maven POM with:
 ```
